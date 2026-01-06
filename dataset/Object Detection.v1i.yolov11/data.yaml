@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['Banner', 'Beer-barrel', 'Beer-bottle', 'Beer-glass', 'Bilboard', 'Person', 'Poster']
+
+roboflow:
+  workspace: hackathon-project-qe9en
+  project: object-detection-e3ksu
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hackathon-project-qe9en/object-detection-e3ksu/dataset/1
