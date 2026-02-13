@@ -1,0 +1,10 @@
+# Model files
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+runs/
+weights/
+
