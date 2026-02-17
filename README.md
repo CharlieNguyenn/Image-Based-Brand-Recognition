@@ -145,3 +145,14 @@ python train_all.py --skip-detection
 - Training logs are saved as CSV files for analysis
 - Training progress is displayed with progress bars and metrics
 - Mixed precision training is enabled for TensorFlow models to speed up training on compatible GPUs
+
+### Example Output Images
+After running the app and uploading images, processed results are saved to:
+- `static/results/`
+  
+Some sample outputs (already generated) are:
+- Original uploads:
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/a7a9d5af-5111-4597-a352-f4f2180f720a" />
+- Corresponding processed results:
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/3bc23e58-1ad9-481d-9536-932d38b74bcd" />
+
